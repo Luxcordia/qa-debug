@@ -169,10 +169,14 @@ qa-debug is built on the **IDEAL debugging framework**: Identify and reproduce t
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for code standards, the process for adding commands, and pull request requirements.
 
+## Security
+
+To report a vulnerability, see [SECURITY.md](SECURITY.md). Please do not open a public issue for it.
+
 ---
 
 ## License
 
 Copyright 2026 Luxcordia
 
-Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text.
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text and [NOTICE](NOTICE) for attribution.
